@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "trading-bot"
+version = "1.0.0"
+description = "A simplified trading bot for Binance Futures Testnet (USDT-M)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+dependencies = [
+    "requests==2.32.3",
+    "python-dotenv==1.0.1",
+    "rich==13.9.4",
+]
+
+[project.scripts]
+# Allows running the bot as:  trading-bot [args]
+trading-bot = "cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bot*"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-mock>=3.12",
+]

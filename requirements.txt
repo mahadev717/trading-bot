@@ -1,0 +1,23 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Binance Futures Testnet Trading Bot — Python Dependencies
+# Python 3.9+ required
+# Install with:  pip install -r requirements.txt
+#
+# Tip: Use a virtual environment to avoid conflicts with system packages:
+#   python -m venv venv
+#   venv\Scripts\activate     (Windows)
+#   source venv/bin/activate  (Linux/macOS)
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ── HTTP Client ──────────────────────────────────────────────────────────────
+# Direct REST calls with HMAC-SHA256 request signing to Binance Futures Testnet
+requests>=2.32.3
+
+# ── Environment & Config ─────────────────────────────────────────────────────
+# Loads API keys from .env file; falls back to environment variables
+python-dotenv>=1.0.1
+
+# ── Terminal UI / CLI ─────────────────────────────────────────────────────────
+# Rich tables, panels, spinners, styled prompts, and interactive menus
+rich>=13.7.0
